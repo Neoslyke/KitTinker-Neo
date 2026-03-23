@@ -9,8 +9,8 @@ namespace KitTinker;
 public class KitTinker : TerrariaPlugin
 {
     public override string Name => "KitTinker";
-    public override string Author => "YourName";
-    public override Version Version => new(1, 0, 0);
+    public override string Author => "Neoslyke";
+    public override Version Version => new(2, 1, 0);
     public override string Description => "Reforge items with specific prefixes like the Goblin Tinkerer.";
 
     public KitTinker(Main game) : base(game) { }
